@@ -1,0 +1,37 @@
+{
+  "name": "sc-agent",
+  "version": "0.1.0",
+  "description": "Hosted Claude Code Bot with Brainwares memory support",
+  "main": "dist/src/daemon.js",
+  "bin": {
+    "sca": "./dist/bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prestart": "npm run build",
+    "start": "node dist/src/daemon.js",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "claude",
+    "agent",
+    "bot",
+    "slack",
+    "discord",
+    "brainwares"
+  ],
+  "author": "SpaceCorps",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^3.21.2",
+    "commander": "^12.1.0",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-pty": "^1.1.0-beta21",
+    "strip-ansi": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "typescript": "^5.5.2"
+  }
+}

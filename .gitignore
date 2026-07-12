@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Ignore active workspace files but keep the CLAUDE.md template
+workspace/*
+!workspace/CLAUDE.md
