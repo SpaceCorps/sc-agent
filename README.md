@@ -1,6 +1,11 @@
-# sc-agent (SpaceCorps Agent) ⚡🤖
+# sc-agent: self-hosted Claude Code bot for Slack and Discord
 
-> **A self-hosted personal AI coding companion.** Connects Anthropic's official `claude-code` CLI under the hood to Slack and Discord, powered by a unified workspace and local `brainwares` memory indexing. Perfect for hosting on Sliplane.
+![Node.js and TypeScript](https://img.shields.io/badge/Node.js-TypeScript-3178C6)
+![Docker ready](https://img.shields.io/badge/Docker-ready-2496ED)
+
+**sc-agent (SpaceCorps Agent) lets you talk to your own Claude Code from Slack or Discord.** It runs Anthropic's `claude-code` CLI on your server, in one shared workspace, with local `brainwares` memory indexing. It ships as a Docker image build, for example for Sliplane.
+
+[Features](#key-features) · [Install](#installation--local-setup) · [CLI reference](#cli-reference-sca) · [Deploy on Sliplane](#sliplane-deployment)
 
 ---
 
@@ -99,6 +104,16 @@ Sliplane will deploy the project using the included `Dockerfile`.
    - `SLACK_APP_TOKEN`
    - `DISCORD_TOKEN`
 3. **Mount Storage**: Mount a persistent volume at `/workspace` and `/root/.config` to ensure your configuration and workspace code/git state persist across container restarts.
+
+---
+
+## Related projects
+
+- [open-agents](https://github.com/SpaceCorps/open-agents): one interface over seven coding-agent CLIs, with memory between runs
+- [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli): deploy and manage Sliplane services from the terminal
+- [Claude Sessions CLI](https://github.com/SpaceCorps/Claude-Sessions-Cli): recover Claude desktop Code sessions after switching accounts
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
 
 ---
 
