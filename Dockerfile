@@ -1,7 +1,7 @@
 # ==========================================
 # Stage 1: Build the Rust Brainwares CLI
 # ==========================================
-FROM rust:1.80-slim AS rust-builder
+FROM rust:1.101.0-slim-bookworm AS rust-builder
 
 WORKDIR /build
 COPY brainwares-cli ./brainwares-cli
